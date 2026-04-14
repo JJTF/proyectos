@@ -1,2 +1,3 @@
 #comentario
-print("hello world")
+nombre="pepe"
+print("nombre")
